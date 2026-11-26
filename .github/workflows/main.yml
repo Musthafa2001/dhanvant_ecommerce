@@ -17,6 +17,7 @@ jobs:
 
       - name: Copy files to htdocs
         run: |
+          echo "Hello world"
           cp -r ./* /home/musthafa/htdocs/
           cp -r ./.[!.]* /home/musthafa/htdocs/ 2>/dev/null || true
           rm -rf /home/musthafa/htdocs/.git /home/musthafa/htdocs/.github
