@@ -1,0 +1,14 @@
+name: Pushing the master branch to production server
+
+on:
+  push:
+    branches:
+      -  main
+
+jobs:
+  deploy_the_software:
+    runs-on: self-hosted
+    steps:
+      - name: listing the working-directory
+        run: ls
+    
