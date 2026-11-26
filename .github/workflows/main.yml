@@ -1,20 +1,22 @@
-name: Pushing the master branch to production server
+name: Push main branch to production server
 
 on:
   push:
     branches:
-      -  main
+      - main
 
 jobs:
   deploy_the_software:
     runs-on: self-hosted
     steps:
-      - name: listing the working-directory
-        run: ls
-      - name: checkingout the software
+      - name: Checkout repository
         uses: actions/checkout@v6
-      - name: listing the directory
-        run: la -la
-      - name: coping the files
-        run: cp /home/musthafa/dhanvant/actions-runner/_work/_temp/aea906e3-6649-48f3-a046-20ec776b3565 /home/musthafa/htdocs/
 
+      - name: List working directory
+        run: ls -la
+
+      - name: Copy files to htdocs
+        run: |
+          cp -r ./* /home/musthafa/htdocs/
+          cp -r ./.[!.]* /home/musthafa/htdocs/ 2>/dev/null || true
+          rm -rf /home/musthafa/htdocs/.git /home/musthafa/htdocs/.github
