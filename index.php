@@ -108,7 +108,7 @@
 <nav class="navbar navbar-expand-lg navbar-dark">
     <div class="container">
 
-        <a class="navbar-brand" href="#">ShopEasy</a>
+        <a class="navbar-brand" href="#">Musthafa</a>
 
         <button class="navbar-toggler" type="button"
             data-bs-toggle="collapse" data-bs-target="#navbarMenu">
