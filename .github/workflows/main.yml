@@ -11,4 +11,6 @@ jobs:
     steps:
       - name: listing the working-directory
         run: ls
-    
+      - name: checkingout the software
+        uses: actions/checkout@v6
+
